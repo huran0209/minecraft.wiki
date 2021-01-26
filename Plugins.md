@@ -2,7 +2,7 @@
 ## WorldEdit
 (https://dev.bukkit.org/projects/worldedit)
 
-## WorldBorder 
+## ~~WorldBorder~~ 
 (https://www.spigotmc.org/resources/worldborder.60905/)
 - メインワールドの大きさをr=4000に制限
 ```
@@ -11,7 +11,7 @@
 ```
 
 ## Dynmap
-(https://www.spigotmc.org/resources/dynmap.274/)
+(https://dev.bukkit.org/projects/dynmap)
 - 予め描写
 ```
 /dynmap fullrender world:flat
@@ -32,6 +32,10 @@
 ## EditableSign
 (https://www.spigotmc.org/resources/editablesign.2502/)
 - 看板の編集を可能に
+```
+/es : toggle between editable and non-editable mode
+/es help : displays a help menu
+```
 
 ## UltimateTimber
 (https://songoda.com/marketplace/product/ultimatetimber-the-realistic-tree-chopper.18)
