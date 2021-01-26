@@ -1,5 +1,5 @@
-# minecraft server
-## server情報
+# minecraft server (spigot)
+## PC
 - cpu: Intel(R) Core(TM) i7-4790K CPU @ 4.00GHz
 - memory: DDR3-1600 MT/s (8GBを割当)
 - storage: ATA INTEL SSDSC2BB80 (scsi)
