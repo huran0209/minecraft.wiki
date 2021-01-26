@@ -11,7 +11,7 @@
 ```
 
 ## Dynmap
-(https://dev.bukkit.org/projects/dynmap)
+(https://www.spigotmc.org/resources/dynmap.274/)
 - 予め描写
 ```
 /dynmap fullrender world:flat
