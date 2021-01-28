@@ -1,4 +1,4 @@
-# minecraft server (spigot)
+# minecraft server (spigot 1.16.5)
 ## PC
 - cpu: Intel(R) Core(TM) i7-4790K CPU @ 4.00GHz
 - memory: DDR3-1600 MT/s (8GBを割当)
@@ -17,3 +17,8 @@
 定期的にリセットする予定
 - version: 1.14
 - seed: -1389479166666961441
+
+### nether_update
+spigot_server-1.16.5にアップデートして追加
+- version: 1.16
+- seed: 8587780527219864271
