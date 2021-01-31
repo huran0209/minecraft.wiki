@@ -22,3 +22,8 @@
 spigot_server-1.16.5にアップデートして追加
 - version: 1.16
 - seed: 8587780527219864271
+
+### nether_update_nether
+nether_updateにlinkされているnther
+- version: 1.16.5
+- seed: -8301302252249820368
